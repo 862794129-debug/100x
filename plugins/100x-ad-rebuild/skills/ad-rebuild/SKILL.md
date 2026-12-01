@@ -93,7 +93,7 @@ description: 改片（换产品）：把一条现成的广告里的产品换成�
 
 通道有「整套换产品」（100x 的 `100x_rebuild_*`，只对开通了改片的企业账户）时，编导也可以把整件事交给服务端：
 
-1. 原片：公开链接直接交；本机文件先上传（100x 单个文件 20 MB 以内，超了 `media.mjs shrink` 压小，或者给链接）。`100x_rebuild_intake` 拿到 `video_id`。
+1. 原片：公开链接直接交；本机文件照 [100x 通道](../../channels/100x.md) 的「上传」先传上去（最大 150 MB）。`100x_rebuild_intake` 拿到 `video_id`。
 2. 按 `poll_after_ms` 调 `100x_rebuild_status`，直到解析完。
 3. `100x_rebuild_products` 选产品；`ready` 为 false 的，请编导在返回的 `page_url` 里给产品标一张图。
 4. `100x_rebuild_quote` 报价，告诉编导积分，他同意后 `100x_rebuild_submit`（`max_credits` 填他同意的上限，幂等键复用）。

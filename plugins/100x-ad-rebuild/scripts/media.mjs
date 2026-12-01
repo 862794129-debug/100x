@@ -158,9 +158,10 @@ export function readTranscript(path) {
       return [{ start: srtTime(m[1]), end: srtTime(m[2]), text: rows.slice(i + 1).join(' ') }];
     });
   }
-  const data = JSON.parse(text);
+  const raw = JSON.parse(text);
+  const data = raw.result && !Array.isArray(raw) ? raw.result : raw;
   const rows = Array.isArray(data) ? data : (data.lines || data.segments || []);
-  return rows.map((r) => ({ start: Number(r.start), end: Number(r.end), text: String(r.text).trim(), ...(r.zh ? { zh: r.zh } : {}) }));
+  return rows.map((r) => ({ start: Number(r.start ?? r.start_seconds), end: Number(r.end ?? r.end_seconds), text: String(r.text).trim(), ...(r.zh ? { zh: r.zh } : {}) }));
 }
 
 export function prep(video, sheetDir, { cuts = null, transcript = null } = {}) {
