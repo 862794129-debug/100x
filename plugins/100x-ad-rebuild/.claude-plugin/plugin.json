@@ -1,10 +1,15 @@
 {
   "name": "100x-ad-rebuild",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "改片：把一条现成的广告换成你的产品。视频识别、产品参考图、分镜提示词、生成、评审、合片，Claude 在你电脑上按步骤做；生成默认走 100x，也能接你自己的通道。",
   "author": {
     "name": "100x"
   },
   "homepage": "https://100xspeed.app/mcp/",
-  "keywords": ["ads", "video", "product-swap", "100x"]
+  "keywords": [
+    "ads",
+    "video",
+    "product-swap",
+    "100x"
+  ]
 }
