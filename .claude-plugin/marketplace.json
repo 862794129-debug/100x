@@ -1,0 +1,28 @@
+{
+  "name": "100x-studio",
+  "owner": {
+    "name": "100x"
+  },
+  "metadata": {
+    "description": "100x 的 Claude Code 插件"
+  },
+  "plugins": [
+    {
+      "name": "100x-ad-rebuild",
+      "source": "./plugins/100x-ad-rebuild",
+      "description": "改片：把一条现成的广告换成你的产品。视频识别、产品参考图、分镜提示词、生成、评审、合片，Claude 在你电脑上按步骤做；生成默认走 100x，也能接你自己的通道。",
+      "version": "0.1.0",
+      "category": "productivity",
+      "homepage": "https://100xspeed.app/mcp/"
+    },
+    {
+      "name": "100x",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/kezd088/100x-mcp.git",
+        "path": "plugins/100x"
+      },
+      "description": "100x 连接插件：在 Claude Code 里用 100x 生成图片和视频（改片插件的默认通道）。"
+    }
+  ]
+}
